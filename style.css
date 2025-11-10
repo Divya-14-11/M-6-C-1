@@ -1,0 +1,20 @@
+body{
+    background-color: cyan;
+    text-align: center;
+    font-family: cursive;
+}
+
+h1{
+    color: darkblue;
+    font-family: algerian;
+    font-size: 50px;
+    font-weight: bold;
+}
+form{
+    margin-top: 50px;
+    font-size: 20px;
+
+    color: darkred;
+    font-weight: bold;
+
+}
